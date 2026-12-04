@@ -37,7 +37,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Hourwise. All rights reserved.</p>
+          <p>© 2026 Hourwise. All rights reserved.</p>
 
           <p className="text-white/60">
             Developed by{" "}
